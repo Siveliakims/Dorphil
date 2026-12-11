@@ -57,7 +57,7 @@ function renderMenu() {
   }
   menuGrid.innerHTML = filtered.map(item => `
     <article class="menu-item reveal">
-      <div class="menu-item-image"><img src="${item.image}" alt="Replace with a photograph of ${item.name}" loading="lazy"><span class="image-filename">${item.image}</span></div>
+      <div class="menu-item-image"><img src="${item.image}" alt="${item.name}" loading="lazy"></div>
       <div class="menu-item-body"><span class="badge">${item.category}</span><h3>${item.name}</h3><p>${item.description}</p><strong class="menu-price">${item.price}</strong>
         <a class="btn btn-primary" href="${makeOrderLink(item)}" target="_blank" rel="noopener">Order on WhatsApp ↗</a>
       </div>
